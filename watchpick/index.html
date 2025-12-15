@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>What Should I Watch Tonight?</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <main id="app" class="app">
+    <header class="topbar">
+      <h1 class="logo">WatchPick</h1>
+      <button id="modeToggle" class="chip">Movie</button>
+    </header>
+
+    <section class="wizard">
+      <div id="question" class="question">How are you feeling?</div>
+      <div id="chips" class="chips"></div>
+      <div class="controls">
+        <button id="nextBtn" class="btn primary">Next</button>
+        <button id="regenBtn" class="btn">Regenerate</button>
+      </div>
+    </section>
+
+    <section id="result" class="result hidden">
+      <img id="poster" class="poster" alt="poster"/>
+      <div class="meta">
+        <h2 id="title"></h2>
+        <p id="why" class="why"></p>
+        <div class="actions">
+          <a id="trailer" target="_blank" class="btn">Play Trailer</a>
+          <button id="saveBtn" class="btn">Save</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

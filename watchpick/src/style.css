@@ -1,0 +1,106 @@
+:root {
+  --bg: #0f1724;
+  --card: rgba(255, 255, 255, 0.06);
+  --accent: linear-gradient(90deg, #7ee8fa, #80ffdb);
+  --glass: rgba(255, 255, 255, 0.04);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #071028 0%, #0f1724 100%);
+  color: #e6eef6;
+  min-height: 100vh;
+}
+.app {
+  max-width: 980px;
+  margin: 36px auto;
+  padding: 28px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
+  backdrop-filter: blur(6px);
+}
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+.logo {
+  font-size: 20px;
+  letter-spacing: 0.6px;
+}
+.chip {
+  background: var(--glass);
+  border-radius: 999px;
+  padding: 8px 14px;
+  border: none;
+  color: inherit;
+}
+.wizard {
+  padding: 18px;
+  background: var(--card);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.question {
+  font-weight: 600;
+  font-size: 18px;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.chips .option {
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  cursor: pointer;
+}
+.chips .option.active {
+  background: rgba(255, 255, 255, 0.06);
+  transform: translateY(-2px);
+}
+.controls {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+.btn {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: none;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+.btn.primary {
+  background: linear-gradient(90deg, #2dd4bf, #60a5fa);
+  color: #052e2f;
+}
+.result {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 16px;
+  margin-top: 16px;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 12px;
+}
+.poster {
+  width: 140px;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(2, 6, 23, 0.6);
+}
+.hidden {
+  display: none;
+}
